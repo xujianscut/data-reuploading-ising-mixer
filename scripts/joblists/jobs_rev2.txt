@@ -1,0 +1,672 @@
+python run.py --cfg '{"kind":"qha","L":4,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L4 --n 13 --k 5 --seed 0 --lr 0.005 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":4,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L4 --n 13 --k 5 --seed 1 --lr 0.005 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":4,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L4 --n 13 --k 5 --seed 2 --lr 0.005 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":4,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L4 --n 13 --k 5 --seed 3 --lr 0.005 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":4,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L4 --n 13 --k 5 --seed 4 --lr 0.005 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":4,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L4 --n 13 --k 5 --seed 5 --lr 0.005 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":4,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L4 --n 13 --k 5 --seed 6 --lr 0.005 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":4,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L4 --n 13 --k 5 --seed 7 --lr 0.005 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":4,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L4 --n 13 --k 5 --seed 0 --lr 0.008 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":4,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L4 --n 13 --k 5 --seed 1 --lr 0.008 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":4,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L4 --n 13 --k 5 --seed 2 --lr 0.008 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":4,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L4 --n 13 --k 5 --seed 3 --lr 0.008 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":4,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L4 --n 13 --k 5 --seed 4 --lr 0.008 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":4,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L4 --n 13 --k 5 --seed 5 --lr 0.008 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":4,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L4 --n 13 --k 5 --seed 6 --lr 0.008 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":4,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L4 --n 13 --k 5 --seed 7 --lr 0.008 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":4,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L4 --n 13 --k 5 --seed 0 --lr 0.02 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":4,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L4 --n 13 --k 5 --seed 1 --lr 0.02 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":4,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L4 --n 13 --k 5 --seed 2 --lr 0.02 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":4,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L4 --n 13 --k 5 --seed 3 --lr 0.02 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":4,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L4 --n 13 --k 5 --seed 4 --lr 0.02 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":4,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L4 --n 13 --k 5 --seed 5 --lr 0.02 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":4,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L4 --n 13 --k 5 --seed 6 --lr 0.02 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":4,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L4 --n 13 --k 5 --seed 7 --lr 0.02 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 13 --k 5 --seed 0 --lr 0.005 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 13 --k 5 --seed 1 --lr 0.005 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 13 --k 5 --seed 2 --lr 0.005 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 13 --k 5 --seed 3 --lr 0.005 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 13 --k 5 --seed 4 --lr 0.005 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 13 --k 5 --seed 5 --lr 0.005 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 13 --k 5 --seed 6 --lr 0.005 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 13 --k 5 --seed 7 --lr 0.005 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 13 --k 5 --seed 0 --lr 0.008 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 13 --k 5 --seed 1 --lr 0.008 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 13 --k 5 --seed 2 --lr 0.008 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 13 --k 5 --seed 3 --lr 0.008 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 13 --k 5 --seed 4 --lr 0.008 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 13 --k 5 --seed 5 --lr 0.008 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 13 --k 5 --seed 6 --lr 0.008 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 13 --k 5 --seed 7 --lr 0.008 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 13 --k 5 --seed 0 --lr 0.02 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 13 --k 5 --seed 1 --lr 0.02 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 13 --k 5 --seed 2 --lr 0.02 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 13 --k 5 --seed 3 --lr 0.02 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 13 --k 5 --seed 4 --lr 0.02 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 13 --k 5 --seed 5 --lr 0.02 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 13 --k 5 --seed 6 --lr 0.02 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 13 --k 5 --seed 7 --lr 0.02 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 0 --lr 0.005 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 1 --lr 0.005 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 2 --lr 0.005 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 3 --lr 0.005 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 4 --lr 0.005 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 5 --lr 0.005 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 6 --lr 0.005 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 7 --lr 0.005 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 100 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 100 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 100 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 101 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 101 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 101 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 102 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 102 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 102 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 103 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 103 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 103 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 104 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 104 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 104 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 105 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 105 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 105 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 106 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 106 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 106 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 107 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 107 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 4 --seed 107 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 0 --lr 0.005 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 1 --lr 0.005 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 2 --lr 0.005 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 3 --lr 0.005 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 4 --lr 0.005 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 5 --lr 0.005 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 6 --lr 0.005 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 7 --lr 0.005 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 100 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 100 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 100 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 101 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 101 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 101 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 102 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 102 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 102 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 103 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 103 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 103 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 104 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 104 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 104 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 105 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 105 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 105 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 106 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 106 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 106 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 107 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 107 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 5 --seed 107 --lr 0.005 --epochs 200 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 0 --lr 0.003 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 1 --lr 0.003 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 2 --lr 0.003 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 3 --lr 0.003 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 4 --lr 0.003 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 5 --lr 0.003 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 6 --lr 0.003 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 7 --lr 0.003 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 100 --lr 0.003 --epochs 200 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 100 --lr 0.003 --epochs 200 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 100 --lr 0.003 --epochs 200 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 101 --lr 0.003 --epochs 200 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 101 --lr 0.003 --epochs 200 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 101 --lr 0.003 --epochs 200 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 102 --lr 0.003 --epochs 200 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 102 --lr 0.003 --epochs 200 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 102 --lr 0.003 --epochs 200 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 103 --lr 0.003 --epochs 200 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 103 --lr 0.003 --epochs 200 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 103 --lr 0.003 --epochs 200 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 104 --lr 0.003 --epochs 200 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 104 --lr 0.003 --epochs 200 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 104 --lr 0.003 --epochs 200 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 105 --lr 0.003 --epochs 200 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 105 --lr 0.003 --epochs 200 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 105 --lr 0.003 --epochs 200 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 106 --lr 0.003 --epochs 200 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 106 --lr 0.003 --epochs 200 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 106 --lr 0.003 --epochs 200 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 107 --lr 0.003 --epochs 200 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 107 --lr 0.003 --epochs 200 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"ClassicalAttnHead","kw":{"d_model":16}}' --name attn1_d16 --n 12 --k 6 --seed 107 --lr 0.003 --epochs 200 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 0 --lr 0.008 --epochs 100 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 1 --lr 0.008 --epochs 100 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 2 --lr 0.008 --epochs 100 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 3 --lr 0.008 --epochs 100 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 4 --lr 0.008 --epochs 100 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 5 --lr 0.008 --epochs 100 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 6 --lr 0.008 --epochs 100 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 7 --lr 0.008 --epochs 100 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 100 --lr 0.008 --epochs 100 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 100 --lr 0.008 --epochs 100 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 100 --lr 0.008 --epochs 100 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 101 --lr 0.008 --epochs 100 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 101 --lr 0.008 --epochs 100 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 101 --lr 0.008 --epochs 100 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 102 --lr 0.008 --epochs 100 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 102 --lr 0.008 --epochs 100 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 102 --lr 0.008 --epochs 100 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 103 --lr 0.008 --epochs 100 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 103 --lr 0.008 --epochs 100 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 103 --lr 0.008 --epochs 100 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 104 --lr 0.008 --epochs 100 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 104 --lr 0.008 --epochs 100 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 104 --lr 0.008 --epochs 100 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 105 --lr 0.008 --epochs 100 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 105 --lr 0.008 --epochs 100 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 105 --lr 0.008 --epochs 100 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 106 --lr 0.008 --epochs 100 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 106 --lr 0.008 --epochs 100 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 106 --lr 0.008 --epochs 100 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 107 --lr 0.008 --epochs 100 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 107 --lr 0.008 --epochs 100 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 4 --seed 107 --lr 0.008 --epochs 100 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 0 --lr 0.02 --epochs 100 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 1 --lr 0.02 --epochs 100 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 2 --lr 0.02 --epochs 100 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 3 --lr 0.02 --epochs 100 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 4 --lr 0.02 --epochs 100 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 5 --lr 0.02 --epochs 100 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 6 --lr 0.02 --epochs 100 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 7 --lr 0.02 --epochs 100 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 100 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 100 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 100 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 101 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 101 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 101 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 102 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 102 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 102 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 103 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 103 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 103 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 104 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 104 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 104 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 105 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 105 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 105 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 106 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 106 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 106 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 107 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 107 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 5 --seed 107 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 0 --lr 0.02 --epochs 100 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 1 --lr 0.02 --epochs 100 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 2 --lr 0.02 --epochs 100 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 3 --lr 0.02 --epochs 100 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 4 --lr 0.02 --epochs 100 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 5 --lr 0.02 --epochs 100 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 6 --lr 0.02 --epochs 100 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 7 --lr 0.02 --epochs 100 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 100 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 100 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 100 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 101 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 101 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 101 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 102 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 102 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 102 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 103 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 103 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 103 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 104 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 104 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 104 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 105 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 105 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 105 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 106 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 106 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 106 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 107 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 0 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 107 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 1 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"qha"}' --name qha --n 12 --k 6 --seed 107 --lr 0.02 --epochs 100 --protocol val --probe --init_seed 2 --out res/fresh.jsonl
+python run.py --cfg '{"kind":"d0","cls":"TinyMLP","kw":{"hidden":20}}' --name tiny_mlp --n 12 --k 4 --seed 0 --lr 0.003 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"TinyMLP","kw":{"hidden":20}}' --name tiny_mlp --n 12 --k 4 --seed 1 --lr 0.003 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"TinyMLP","kw":{"hidden":20}}' --name tiny_mlp --n 12 --k 4 --seed 2 --lr 0.003 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"TinyMLP","kw":{"hidden":20}}' --name tiny_mlp --n 12 --k 4 --seed 3 --lr 0.003 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"TinyMLP","kw":{"hidden":20}}' --name tiny_mlp --n 12 --k 4 --seed 4 --lr 0.003 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"TinyMLP","kw":{"hidden":20}}' --name tiny_mlp --n 12 --k 4 --seed 5 --lr 0.003 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"TinyMLP","kw":{"hidden":20}}' --name tiny_mlp --n 12 --k 4 --seed 6 --lr 0.003 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"TinyMLP","kw":{"hidden":20}}' --name tiny_mlp --n 12 --k 4 --seed 7 --lr 0.003 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"TinyMLP","kw":{"hidden":20}}' --name tiny_mlp --n 12 --k 5 --seed 0 --lr 0.005 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"TinyMLP","kw":{"hidden":20}}' --name tiny_mlp --n 12 --k 5 --seed 1 --lr 0.005 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"TinyMLP","kw":{"hidden":20}}' --name tiny_mlp --n 12 --k 5 --seed 2 --lr 0.005 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"TinyMLP","kw":{"hidden":20}}' --name tiny_mlp --n 12 --k 5 --seed 3 --lr 0.005 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"TinyMLP","kw":{"hidden":20}}' --name tiny_mlp --n 12 --k 5 --seed 4 --lr 0.005 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"TinyMLP","kw":{"hidden":20}}' --name tiny_mlp --n 12 --k 5 --seed 5 --lr 0.005 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"TinyMLP","kw":{"hidden":20}}' --name tiny_mlp --n 12 --k 5 --seed 6 --lr 0.005 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"TinyMLP","kw":{"hidden":20}}' --name tiny_mlp --n 12 --k 5 --seed 7 --lr 0.005 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"TinyMLP","kw":{"hidden":20}}' --name tiny_mlp --n 12 --k 6 --seed 0 --lr 0.012 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"TinyMLP","kw":{"hidden":20}}' --name tiny_mlp --n 12 --k 6 --seed 1 --lr 0.012 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"TinyMLP","kw":{"hidden":20}}' --name tiny_mlp --n 12 --k 6 --seed 2 --lr 0.012 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"TinyMLP","kw":{"hidden":20}}' --name tiny_mlp --n 12 --k 6 --seed 3 --lr 0.012 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"TinyMLP","kw":{"hidden":20}}' --name tiny_mlp --n 12 --k 6 --seed 4 --lr 0.012 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"TinyMLP","kw":{"hidden":20}}' --name tiny_mlp --n 12 --k 6 --seed 5 --lr 0.012 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"TinyMLP","kw":{"hidden":20}}' --name tiny_mlp --n 12 --k 6 --seed 6 --lr 0.012 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"d0","cls":"TinyMLP","kw":{"hidden":20}}' --name tiny_mlp --n 12 --k 6 --seed 7 --lr 0.012 --epochs 200 --protocol val --probe --out res/probe_sel.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 12 --k 5 --seed 0 --lr 0.005 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 12 --k 5 --seed 1 --lr 0.005 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 12 --k 5 --seed 2 --lr 0.005 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 12 --k 5 --seed 3 --lr 0.005 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 12 --k 5 --seed 4 --lr 0.005 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 12 --k 5 --seed 5 --lr 0.005 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 12 --k 5 --seed 6 --lr 0.005 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 12 --k 5 --seed 7 --lr 0.005 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 12 --k 5 --seed 0 --lr 0.008 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 12 --k 5 --seed 1 --lr 0.008 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 12 --k 5 --seed 2 --lr 0.008 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 12 --k 5 --seed 3 --lr 0.008 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 12 --k 5 --seed 4 --lr 0.008 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 12 --k 5 --seed 5 --lr 0.008 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 12 --k 5 --seed 6 --lr 0.008 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 12 --k 5 --seed 7 --lr 0.008 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 12 --k 5 --seed 0 --lr 0.02 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 12 --k 5 --seed 1 --lr 0.02 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 12 --k 5 --seed 2 --lr 0.02 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 12 --k 5 --seed 3 --lr 0.02 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 12 --k 5 --seed 4 --lr 0.02 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 12 --k 5 --seed 5 --lr 0.02 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 12 --k 5 --seed 6 --lr 0.02 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966}' --name cz_L3 --n 12 --k 5 --seed 7 --lr 0.02 --epochs 100 --protocol val --probe --out res/cube.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 1 --seed 0 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 1 --seed 1 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 1 --seed 2 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 1 --seed 3 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 1 --seed 4 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 1 --seed 5 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 1 --seed 6 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 1 --seed 7 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 1 --seed 0 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 1 --seed 1 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 1 --seed 2 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 1 --seed 3 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 1 --seed 4 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 1 --seed 5 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 1 --seed 6 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 1 --seed 7 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 1 --seed 0 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 1 --seed 1 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 1 --seed 2 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 1 --seed 3 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 1 --seed 4 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 1 --seed 5 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 1 --seed 6 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 1 --seed 7 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 2 --seed 0 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 2 --seed 1 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 2 --seed 2 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 2 --seed 3 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 2 --seed 4 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 2 --seed 5 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 2 --seed 6 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 2 --seed 7 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 2 --seed 0 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 2 --seed 1 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 2 --seed 2 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 2 --seed 3 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 2 --seed 4 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 2 --seed 5 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 2 --seed 6 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 2 --seed 7 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 2 --seed 0 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 2 --seed 1 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 2 --seed 2 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 2 --seed 3 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 2 --seed 4 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 2 --seed 5 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 2 --seed 6 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 2 --seed 7 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 3 --seed 0 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 3 --seed 1 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 3 --seed 2 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 3 --seed 3 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 3 --seed 4 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 3 --seed 5 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 3 --seed 6 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 3 --seed 7 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 3 --seed 0 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 3 --seed 1 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 3 --seed 2 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 3 --seed 3 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 3 --seed 4 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 3 --seed 5 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 3 --seed 6 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 3 --seed 7 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 3 --seed 0 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 3 --seed 1 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 3 --seed 2 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 3 --seed 3 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 3 --seed 4 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 3 --seed 5 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 3 --seed 6 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 3 --seed 7 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 4 --seed 0 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 4 --seed 1 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 4 --seed 2 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 4 --seed 3 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 4 --seed 4 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 4 --seed 5 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 4 --seed 6 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 4 --seed 7 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 4 --seed 0 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 4 --seed 1 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 4 --seed 2 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 4 --seed 3 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 4 --seed 4 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 4 --seed 5 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 4 --seed 6 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 4 --seed 7 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 4 --seed 0 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 4 --seed 1 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 4 --seed 2 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 4 --seed 3 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 4 --seed 4 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 4 --seed 5 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 4 --seed 6 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 4 --seed 7 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 5 --seed 0 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 5 --seed 1 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 5 --seed 2 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 5 --seed 3 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 5 --seed 4 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 5 --seed 5 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 5 --seed 6 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 5 --seed 7 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 5 --seed 0 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 5 --seed 1 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 5 --seed 2 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 5 --seed 3 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 5 --seed 4 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 5 --seed 5 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 5 --seed 6 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 5 --seed 7 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 5 --seed 0 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 5 --seed 1 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 5 --seed 2 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 5 --seed 3 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 5 --seed 4 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 5 --seed 5 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 5 --seed 6 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 5 --seed 7 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 6 --seed 0 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 6 --seed 1 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 6 --seed 2 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 6 --seed 3 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 6 --seed 4 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 6 --seed 5 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 6 --seed 6 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 6 --seed 7 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 6 --seed 0 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 6 --seed 1 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 6 --seed 2 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 6 --seed 3 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 6 --seed 4 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 6 --seed 5 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 6 --seed 6 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 6 --seed 7 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 6 --seed 0 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 6 --seed 1 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 6 --seed 2 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 6 --seed 3 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 6 --seed 4 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 6 --seed 5 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 6 --seed 6 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none"}' --name nocoup --n 12 --k 6 --seed 7 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 1 --seed 0 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 1 --seed 1 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 1 --seed 2 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 1 --seed 3 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 1 --seed 4 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 1 --seed 5 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 1 --seed 6 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 1 --seed 7 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 1 --seed 0 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 1 --seed 1 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 1 --seed 2 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 1 --seed 3 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 1 --seed 4 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 1 --seed 5 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 1 --seed 6 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 1 --seed 7 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 1 --seed 0 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 1 --seed 1 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 1 --seed 2 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 1 --seed 3 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 1 --seed 4 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 1 --seed 5 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 1 --seed 6 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 1 --seed 7 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 2 --seed 0 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 2 --seed 1 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 2 --seed 2 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 2 --seed 3 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 2 --seed 4 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 2 --seed 5 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 2 --seed 6 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 2 --seed 7 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 2 --seed 0 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 2 --seed 1 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 2 --seed 2 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 2 --seed 3 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 2 --seed 4 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 2 --seed 5 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 2 --seed 6 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 2 --seed 7 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 2 --seed 0 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 2 --seed 1 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 2 --seed 2 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 2 --seed 3 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 2 --seed 4 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 2 --seed 5 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 2 --seed 6 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 2 --seed 7 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 3 --seed 0 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 3 --seed 1 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 3 --seed 2 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 3 --seed 3 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 3 --seed 4 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 3 --seed 5 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 3 --seed 6 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 3 --seed 7 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 3 --seed 0 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 3 --seed 1 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 3 --seed 2 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 3 --seed 3 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 3 --seed 4 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 3 --seed 5 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 3 --seed 6 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 3 --seed 7 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 3 --seed 0 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 3 --seed 1 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 3 --seed 2 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 3 --seed 3 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 3 --seed 4 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 3 --seed 5 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 3 --seed 6 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 3 --seed 7 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 4 --seed 0 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 4 --seed 1 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 4 --seed 2 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 4 --seed 3 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 4 --seed 4 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 4 --seed 5 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 4 --seed 6 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 4 --seed 7 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 4 --seed 0 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 4 --seed 1 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 4 --seed 2 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 4 --seed 3 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 4 --seed 4 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 4 --seed 5 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 4 --seed 6 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 4 --seed 7 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 4 --seed 0 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 4 --seed 1 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 4 --seed 2 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 4 --seed 3 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 4 --seed 4 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 4 --seed 5 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 4 --seed 6 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 4 --seed 7 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 5 --seed 0 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 5 --seed 1 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 5 --seed 2 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 5 --seed 3 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 5 --seed 4 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 5 --seed 5 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 5 --seed 6 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 5 --seed 7 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 5 --seed 0 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 5 --seed 1 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 5 --seed 2 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 5 --seed 3 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 5 --seed 4 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 5 --seed 5 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 5 --seed 6 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 5 --seed 7 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 5 --seed 0 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 5 --seed 1 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 5 --seed 2 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 5 --seed 3 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 5 --seed 4 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 5 --seed 5 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 5 --seed 6 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 5 --seed 7 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 6 --seed 0 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 6 --seed 1 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 6 --seed 2 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 6 --seed 3 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 6 --seed 4 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 6 --seed 5 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 6 --seed 6 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 6 --seed 7 --lr 0.005 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 6 --seed 0 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 6 --seed 1 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 6 --seed 2 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 6 --seed 3 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 6 --seed 4 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 6 --seed 5 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 6 --seed 6 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 6 --seed 7 --lr 0.008 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 6 --seed 0 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 6 --seed 1 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 6 --seed 2 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 6 --seed 3 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 6 --seed 4 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 6 --seed 5 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 6 --seed 6 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","ent":"none","phase_bias":true}' --name nocoup_bias --n 12 --k 6 --seed 7 --lr 0.02 --epochs 100 --protocol val --probe --out res/nocoup.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.1}' --name edge_0.1000 --n 12 --k 5 --seed 0 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.1}' --name edge_0.1000 --n 12 --k 5 --seed 1 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.1}' --name edge_0.1000 --n 12 --k 5 --seed 2 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.1}' --name edge_0.1000 --n 12 --k 5 --seed 3 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.1}' --name edge_0.1000 --n 12 --k 5 --seed 4 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.1}' --name edge_0.1000 --n 12 --k 5 --seed 5 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.1}' --name edge_0.1000 --n 12 --k 5 --seed 6 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.1}' --name edge_0.1000 --n 12 --k 5 --seed 7 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.1}' --name edge_0.1000 --n 12 --k 5 --seed 0 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.1}' --name edge_0.1000 --n 12 --k 5 --seed 1 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.1}' --name edge_0.1000 --n 12 --k 5 --seed 2 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.1}' --name edge_0.1000 --n 12 --k 5 --seed 3 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.1}' --name edge_0.1000 --n 12 --k 5 --seed 4 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.1}' --name edge_0.1000 --n 12 --k 5 --seed 5 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.1}' --name edge_0.1000 --n 12 --k 5 --seed 6 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.1}' --name edge_0.1000 --n 12 --k 5 --seed 7 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.1}' --name edge_0.1000 --n 12 --k 5 --seed 0 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.1}' --name edge_0.1000 --n 12 --k 5 --seed 1 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.1}' --name edge_0.1000 --n 12 --k 5 --seed 2 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.1}' --name edge_0.1000 --n 12 --k 5 --seed 3 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.1}' --name edge_0.1000 --n 12 --k 5 --seed 4 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.1}' --name edge_0.1000 --n 12 --k 5 --seed 5 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.1}' --name edge_0.1000 --n 12 --k 5 --seed 6 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.1}' --name edge_0.1000 --n 12 --k 5 --seed 7 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.3}' --name edge_0.3000 --n 12 --k 5 --seed 0 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.3}' --name edge_0.3000 --n 12 --k 5 --seed 1 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.3}' --name edge_0.3000 --n 12 --k 5 --seed 2 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.3}' --name edge_0.3000 --n 12 --k 5 --seed 3 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.3}' --name edge_0.3000 --n 12 --k 5 --seed 4 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.3}' --name edge_0.3000 --n 12 --k 5 --seed 5 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.3}' --name edge_0.3000 --n 12 --k 5 --seed 6 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.3}' --name edge_0.3000 --n 12 --k 5 --seed 7 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.3}' --name edge_0.3000 --n 12 --k 5 --seed 0 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.3}' --name edge_0.3000 --n 12 --k 5 --seed 1 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.3}' --name edge_0.3000 --n 12 --k 5 --seed 2 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.3}' --name edge_0.3000 --n 12 --k 5 --seed 3 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.3}' --name edge_0.3000 --n 12 --k 5 --seed 4 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.3}' --name edge_0.3000 --n 12 --k 5 --seed 5 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.3}' --name edge_0.3000 --n 12 --k 5 --seed 6 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.3}' --name edge_0.3000 --n 12 --k 5 --seed 7 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.3}' --name edge_0.3000 --n 12 --k 5 --seed 0 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.3}' --name edge_0.3000 --n 12 --k 5 --seed 1 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.3}' --name edge_0.3000 --n 12 --k 5 --seed 2 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.3}' --name edge_0.3000 --n 12 --k 5 --seed 3 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.3}' --name edge_0.3000 --n 12 --k 5 --seed 4 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.3}' --name edge_0.3000 --n 12 --k 5 --seed 5 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.3}' --name edge_0.3000 --n 12 --k 5 --seed 6 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.3}' --name edge_0.3000 --n 12 --k 5 --seed 7 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.6}' --name edge_0.6000 --n 12 --k 5 --seed 0 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.6}' --name edge_0.6000 --n 12 --k 5 --seed 1 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.6}' --name edge_0.6000 --n 12 --k 5 --seed 2 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.6}' --name edge_0.6000 --n 12 --k 5 --seed 3 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.6}' --name edge_0.6000 --n 12 --k 5 --seed 4 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.6}' --name edge_0.6000 --n 12 --k 5 --seed 5 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.6}' --name edge_0.6000 --n 12 --k 5 --seed 6 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.6}' --name edge_0.6000 --n 12 --k 5 --seed 7 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.6}' --name edge_0.6000 --n 12 --k 5 --seed 0 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.6}' --name edge_0.6000 --n 12 --k 5 --seed 1 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.6}' --name edge_0.6000 --n 12 --k 5 --seed 2 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.6}' --name edge_0.6000 --n 12 --k 5 --seed 3 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.6}' --name edge_0.6000 --n 12 --k 5 --seed 4 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.6}' --name edge_0.6000 --n 12 --k 5 --seed 5 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.6}' --name edge_0.6000 --n 12 --k 5 --seed 6 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.6}' --name edge_0.6000 --n 12 --k 5 --seed 7 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.6}' --name edge_0.6000 --n 12 --k 5 --seed 0 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.6}' --name edge_0.6000 --n 12 --k 5 --seed 1 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.6}' --name edge_0.6000 --n 12 --k 5 --seed 2 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.6}' --name edge_0.6000 --n 12 --k 5 --seed 3 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.6}' --name edge_0.6000 --n 12 --k 5 --seed 4 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.6}' --name edge_0.6000 --n 12 --k 5 --seed 5 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.6}' --name edge_0.6000 --n 12 --k 5 --seed 6 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":0.6}' --name edge_0.6000 --n 12 --k 5 --seed 7 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":1.5707963267948966}' --name edge_1.5708 --n 12 --k 5 --seed 0 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":1.5707963267948966}' --name edge_1.5708 --n 12 --k 5 --seed 1 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":1.5707963267948966}' --name edge_1.5708 --n 12 --k 5 --seed 2 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":1.5707963267948966}' --name edge_1.5708 --n 12 --k 5 --seed 3 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":1.5707963267948966}' --name edge_1.5708 --n 12 --k 5 --seed 4 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":1.5707963267948966}' --name edge_1.5708 --n 12 --k 5 --seed 5 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":1.5707963267948966}' --name edge_1.5708 --n 12 --k 5 --seed 6 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":1.5707963267948966}' --name edge_1.5708 --n 12 --k 5 --seed 7 --lr 0.005 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":1.5707963267948966}' --name edge_1.5708 --n 12 --k 5 --seed 0 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":1.5707963267948966}' --name edge_1.5708 --n 12 --k 5 --seed 1 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":1.5707963267948966}' --name edge_1.5708 --n 12 --k 5 --seed 2 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":1.5707963267948966}' --name edge_1.5708 --n 12 --k 5 --seed 3 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":1.5707963267948966}' --name edge_1.5708 --n 12 --k 5 --seed 4 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":1.5707963267948966}' --name edge_1.5708 --n 12 --k 5 --seed 5 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":1.5707963267948966}' --name edge_1.5708 --n 12 --k 5 --seed 6 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":1.5707963267948966}' --name edge_1.5708 --n 12 --k 5 --seed 7 --lr 0.008 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":1.5707963267948966}' --name edge_1.5708 --n 12 --k 5 --seed 0 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":1.5707963267948966}' --name edge_1.5708 --n 12 --k 5 --seed 1 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":1.5707963267948966}' --name edge_1.5708 --n 12 --k 5 --seed 2 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":1.5707963267948966}' --name edge_1.5708 --n 12 --k 5 --seed 3 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":1.5707963267948966}' --name edge_1.5708 --n 12 --k 5 --seed 4 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":1.5707963267948966}' --name edge_1.5708 --n 12 --k 5 --seed 5 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":1.5707963267948966}' --name edge_1.5708 --n 12 --k 5 --seed 6 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl
+python run.py --cfg '{"kind":"qha","L":3,"train_zz":false,"zz_fixed":1.5707963267948966,"edge_delta":1.5707963267948966}' --name edge_1.5708 --n 12 --k 5 --seed 7 --lr 0.02 --epochs 100 --protocol val --probe --out res/edge.jsonl

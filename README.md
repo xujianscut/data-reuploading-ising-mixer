@@ -29,11 +29,10 @@ Main files in `src/`:
 | `qsim.py` | batched GPU state-vector simulator of DRIM (`QHASim`, any coupling graph, fixed or trainable couplings), generic re-uploading circuit, MLP-Mixer, FNet, HOFM |
 | `attn_blocks.py` | Performer, polynomial-kernel and product-of-maps attention inside a Transformer block |
 | `d0_order_k_gap.py` | data generator, softmax attention and MLP baselines, and the PennyLane implementation of the circuit |
-| `run.py` | one training run under the validation protocol (80/20 train/validation split, epoch chosen on validation) |
-| `gen_jobs.py`, `gen_jobs_pra.py` | the job lists `scripts/joblists/jobs.txt` (comparison of 22 models) and `jobs_pra.txt` (Clifford couplings, detuning, scaling, coupling graphs) |
+| `run.py` | one training run under the validation protocol (80/20 train/validation split, epoch chosen on validation); `--probe` adds the accuracy, Walsh-Hadamard spectrum, Boolean influence and gradient attribution of the validation-selected model on the whole cube; `--init_seed` separates the initialization from the support |
+| `gen_jobs.py`, `gen_jobs_pra.py`, `gen_jobs_rev2.py` | the job lists `scripts/joblists/jobs.txt` (comparison of 22 models), `jobs_pra.txt` (Clifford couplings, detuning, scaling, coupling graphs) and `jobs_rev2.txt` (new supports, probe of the selected models, cube accuracy, circuits without couplings, single detuned coupling) |
 | `agg.py` | per-model selection of the configuration with the best mean validation accuracy |
 | `check_equiv.py` | checks that `qsim.py` matches the PennyLane circuit in outputs and gradients |
-| `fourier_probe.py` | Walsh-Hadamard spectrum, Boolean influence and gradient attribution of trained models |
 | `grad_equal_depth.py` | gradient variance for three coupling graphs at equal depth |
 | `hw_validate.py`, `noise_sweep.py`, `ibm_setup.py` | IBM Heron inference and depolarizing-noise sweep |
 
@@ -48,7 +47,8 @@ python build_suite.py            # results/sweep -> suite.json (6552 runs, 86 mo
 python gen_tables.py             # Table III rows and Table VI (per seed)
 python stats_main.py             # p values of Table II
 python selection_sensitivity.py  # configuration-selection rules (Sec. VI B)
-python probe_hw_tables.py        # Tables IV and V
+python rev2_tables.py            # Table IV rows and the numbers of Secs. VI A, B, D
+python hw_table.py               # Table V
 python fig_selection.py          # Fig. 2 (cached in selection.json; delete it to recompute)
 python fig_primitives.py         # Fig. 4
 python fig_pra.py                # Figs. 3 and 5, numbers in fig_pra_numbers.json
@@ -59,10 +59,11 @@ Figures are written to `paper/figures/`.
 | Paper | Records |
 |---|---|
 | Tables II, III, VI, Fig. 4 | `results/sweep/part1`, `results/sweep/part2` (the same job list run on two clusters; `build_suite.py` removes duplicates) |
-| Fig. 3 | `results/pra/clifford.jsonl`, `results/pra/detune.jsonl`, and the `qha_cz` runs in `results/sweep` |
+| Fig. 3 | `results/pra/clifford.jsonl`, `results/pra/detune.jsonl`, `results/rev2/edge.jsonl`, and the `qha_cz` runs in `results/sweep` |
+| New supports, cube accuracy, circuits without couplings (Secs. VI A, B, D) | `results/rev2/fresh.jsonl`, `cube.jsonl`, `nocoup.jsonl` |
 | Fig. 5 | `results/pra/scale_*.jsonl`, `results/pra/grad_equal_depth.jsonl`, `results/noise/noise_sweep.jsonl` |
 | Coupling graphs (Sec. VI F) | `results/pra/graphs.jsonl` |
-| Table IV | `results/probe/fourier.jsonl` |
+| Table IV | `results/rev2/probe_sel.jsonl` |
 | Table V | `results/hardware/hw_per_input.json`: inputs, labels, simulated and measured expectation values with standard errors, transpiled depth and two-qubit gate count of all 100 circuits per register size; trained heads `hw_head_*.pt` |
 
 ## Running experiments

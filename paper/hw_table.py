@@ -1,15 +1,7 @@
-"""Fourier-probe table (results/probe) and IBM hardware table (results/hardware)."""
+"""IBM hardware table (results/hardware/hw_per_input.json): depth, two-qubit gates, accuracy, Wilson interval, correlation."""
 import json, glob, os, collections, numpy as np
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'results') + '/'
-g = collections.defaultdict(list)
-for l in open(R + 'probe/fourier.jsonl'):
-    r = json.loads(l); g[(r['model'], r['k'])].append(r)
-print('model        k   acc    chi_S  proper  infl  grad')
-for (m, k), rs in sorted(g.items()):
-    f = lambda key: np.mean([r[key] for r in rs])
-    print(f'{m:12s} {k}  {f("acc_all_inputs"):.3f}  {f("mass_on_chiS"):.3f}  {f("mass_on_proper_subsets"):.3f}  '
-          f'{sum(r["infl_exact"] for r in rs)}/{len(rs)}   {sum(r["grad_exact"] for r in rs)}/{len(rs)}')
-print('\n n  depth(median,range)  2q gates(median,range)  sim  hw  Wilson95  rho  (per-input records, all 100 circuits)')
+print(' n  depth(median,range)  2q gates(median,range)  sim  hw  Wilson95  rho  (per-input records, all 100 circuits)')
 for d in json.load(open(R + 'hardware/hw_per_input.json')):
     y = np.array(d['y']); Zs, Zh = np.array(d['Z_sim']), np.array(d['Z_hw'])
     k = round(d['hw_acc'] * len(y)); m = len(y); z = 1.96; p = k / m

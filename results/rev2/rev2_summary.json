@@ -1,0 +1,276 @@
+{
+ "fresh attn1_d16 k=4": {
+  "runs": "21/24",
+  "supports_any": "8/8",
+  "supports_all": "6/8",
+  "mean": 0.945,
+  "cube": 0.948
+ },
+ "fresh attn1_d16 k=5": {
+  "runs": "12/24",
+  "supports_any": "8/8",
+  "supports_all": "0/8",
+  "mean": 0.757,
+  "cube": 0.765
+ },
+ "fresh attn1_d16 k=6": {
+  "runs": "0/24",
+  "supports_any": "0/8",
+  "supports_all": "0/8",
+  "mean": 0.513,
+  "cube": 0.52
+ },
+ "fresh qha k=4": {
+  "runs": "24/24",
+  "supports_any": "8/8",
+  "supports_all": "8/8",
+  "mean": 1.0,
+  "cube": 1.0
+ },
+ "fresh qha k=5": {
+  "runs": "24/24",
+  "supports_any": "8/8",
+  "supports_all": "8/8",
+  "mean": 1.0,
+  "cube": 1.0
+ },
+ "fresh qha k=6": {
+  "runs": "24/24",
+  "supports_any": "8/8",
+  "supports_all": "8/8",
+  "mean": 1.0,
+  "cube": 1.0
+ },
+ "probe attn1_d16 k=4": {
+  "test": 0.932,
+  "suite": 0.934,
+  "max_dev_vs_suite": 0.0073,
+  "cube": 0.9348,
+  "chiS": 0.6133,
+  "chiS_min": 0.0,
+  "proper": 0.2425,
+  "infl": "7/8",
+  "grad": "6/8"
+ },
+ "probe attn1_d16 k=5": {
+  "test": 0.713,
+  "suite": 0.695,
+  "max_dev_vs_suite": 0.398,
+  "cube": 0.7206,
+  "chiS": 0.325,
+  "chiS_min": 0.0,
+  "proper": 0.2798,
+  "infl": "5/8",
+  "grad": "0/8"
+ },
+ "probe attn1_d16 k=6": {
+  "test": 0.56,
+  "suite": 0.615,
+  "max_dev_vs_suite": 0.438,
+  "cube": 0.5736,
+  "chiS": 0.1235,
+  "chiS_min": 0.0,
+  "proper": 0.4919,
+  "infl": "2/8",
+  "grad": "1/8"
+ },
+ "probe qha k=4": {
+  "test": 1.0,
+  "suite": 1.0,
+  "max_dev_vs_suite": 0.0,
+  "cube": 0.9997,
+  "chiS": 0.9531,
+  "chiS_min": 0.88077,
+  "proper": 0.0294,
+  "infl": "8/8",
+  "grad": "3/8"
+ },
+ "probe qha k=5": {
+  "test": 1.0,
+  "suite": 1.0,
+  "max_dev_vs_suite": 0.0,
+  "cube": 1.0,
+  "chiS": 0.9749,
+  "chiS_min": 0.91787,
+  "proper": 0.0158,
+  "infl": "8/8",
+  "grad": "0/8"
+ },
+ "probe qha k=6": {
+  "test": 1.0,
+  "suite": 1.0,
+  "max_dev_vs_suite": 0.0027,
+  "cube": 0.9997,
+  "chiS": 0.9709,
+  "chiS_min": 0.90232,
+  "proper": 0.0144,
+  "infl": "8/8",
+  "grad": "0/8"
+ },
+ "probe tiny_mlp k=4": {
+  "test": 1.0,
+  "suite": 1.0,
+  "max_dev_vs_suite": 0.0007,
+  "cube": 1.0,
+  "chiS": 0.8837,
+  "chiS_min": 0.86776,
+  "proper": 0.0866,
+  "infl": "8/8",
+  "grad": "8/8"
+ },
+ "probe tiny_mlp k=5": {
+  "test": 0.998,
+  "suite": 0.998,
+  "max_dev_vs_suite": 0.0033,
+  "cube": 0.999,
+  "chiS": 0.8504,
+  "chiS_min": 0.74951,
+  "proper": 0.145,
+  "infl": "8/8",
+  "grad": "8/8"
+ },
+ "probe tiny_mlp k=6": {
+  "test": 0.999,
+  "suite": 0.999,
+  "max_dev_vs_suite": 0.0027,
+  "cube": 0.9997,
+  "chiS": 0.8872,
+  "chiS_min": 0.80224,
+  "proper": 0.1057,
+  "infl": "8/8",
+  "grad": "8/8"
+ },
+ "cube n=12 L=3 k=5": {
+  "lr": 0.02,
+  "test": 0.48,
+  "cube_mean": 0.5,
+  "cube_max": 0.5007,
+  "solved": "0/8"
+ },
+ "cube n=13 L=3 k=5": {
+  "lr": 0.005,
+  "test": 0.493,
+  "cube_mean": 0.5,
+  "cube_max": 0.5,
+  "solved": "0/8"
+ },
+ "cube n=13 L=4 k=5": {
+  "lr": 0.005,
+  "test": 0.496,
+  "cube_mean": 0.5,
+  "cube_max": 0.5,
+  "solved": "0/8"
+ },
+ "nocoup k=1": {
+  "params": 101,
+  "test": 0.501,
+  "cube": 0.5,
+  "cube_max": 0.5,
+  "solved": "0/8"
+ },
+ "nocoup k=2": {
+  "params": 101,
+  "test": 0.498,
+  "cube": 0.5,
+  "cube_max": 0.5,
+  "solved": "0/8"
+ },
+ "nocoup k=3": {
+  "params": 101,
+  "test": 0.497,
+  "cube": 0.5,
+  "cube_max": 0.5,
+  "solved": "0/8"
+ },
+ "nocoup k=4": {
+  "params": 101,
+  "test": 0.498,
+  "cube": 0.5,
+  "cube_max": 0.5,
+  "solved": "0/8"
+ },
+ "nocoup k=5": {
+  "params": 101,
+  "test": 0.495,
+  "cube": 0.5,
+  "cube_max": 0.5,
+  "solved": "0/8"
+ },
+ "nocoup k=6": {
+  "params": 101,
+  "test": 0.497,
+  "cube": 0.5,
+  "cube_max": 0.5,
+  "solved": "0/8"
+ },
+ "nocoup_bias k=1": {
+  "params": 137,
+  "test": 1.0,
+  "cube": 1.0,
+  "cube_max": 1.0,
+  "solved": "8/8"
+ },
+ "nocoup_bias k=2": {
+  "params": 137,
+  "test": 0.497,
+  "cube": 0.5129,
+  "cube_max": 0.573,
+  "solved": "0/8"
+ },
+ "nocoup_bias k=3": {
+  "params": 137,
+  "test": 0.498,
+  "cube": 0.5171,
+  "cube_max": 0.5938,
+  "solved": "0/8"
+ },
+ "nocoup_bias k=4": {
+  "params": 137,
+  "test": 0.483,
+  "cube": 0.501,
+  "cube_max": 0.5078,
+  "solved": "0/8"
+ },
+ "nocoup_bias k=5": {
+  "params": 137,
+  "test": 0.477,
+  "cube": 0.5017,
+  "cube_max": 0.5115,
+  "solved": "0/8"
+ },
+ "nocoup_bias k=6": {
+  "params": 137,
+  "test": 0.483,
+  "cube": 0.4998,
+  "cube_max": 0.5005,
+  "solved": "0/8"
+ },
+ "edge delta=0.1": {
+  "test": 0.482,
+  "min": 0.473,
+  "cube": 0.501,
+  "solved": "0/8",
+  "chiS": 0.0
+ },
+ "edge delta=0.3": {
+  "test": 0.546,
+  "min": 0.469,
+  "cube": 0.562,
+  "solved": "1/8",
+  "chiS": 0.125
+ },
+ "edge delta=0.6": {
+  "test": 0.677,
+  "min": 0.473,
+  "cube": 0.687,
+  "solved": "3/8",
+  "chiS": 0.374
+ },
+ "edge delta=1.5708": {
+  "test": 0.738,
+  "min": 0.45,
+  "cube": 0.748,
+  "solved": "4/8",
+  "chiS": 0.481
+ }
+}

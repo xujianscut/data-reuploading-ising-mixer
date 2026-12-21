@@ -68,9 +68,11 @@ H_MAT = torch.tensor([[1, 1], [1, -1]], dtype=CDT) / math.sqrt(2)
 class QHASim(nn.Module):
     """Exact re-implementation of d0_order_k_gap.QuantumAttnHead.
     per layer: H on every wire, RZ(enc_w*x), IsingZZ(zz_w) over `pairs`, RY(rot_w); readout <Z_w> -> Linear.
-    train_zz=False freezes the couplings (fixed-mixer control); zz_fixed sets their value."""
+    train_zz=False freezes the couplings (fixed-mixer control); zz_fixed sets their value.
+    phase_bias=True adds a trainable phase to every encoding rotation, RZ(enc_w*x + bias_w)."""
 
-    def __init__(self, n, n_layers=3, entangler="all", train_zz=True, zz_fixed=None, seed_init=None):
+    def __init__(self, n, n_layers=3, entangler="all", train_zz=True, zz_fixed=None, seed_init=None,
+                 phase_bias=False):
         super().__init__()
         self.n, self.L = n, n_layers
         self.pairs = pairs_for(n, entangler)
@@ -84,6 +86,7 @@ class QHASim(nn.Module):
         else:
             self.register_buffer("zz_w", zz)
         self.rot_w = nn.Parameter(u(n_layers, n))
+        self.bias_w = nn.Parameter(u(n_layers, n)) if phase_bias else None
         self.head = nn.Linear(n, 2)
         self.register_buffer("Z", zmat(n, "cpu"))
         if self.pairs:
@@ -100,7 +103,10 @@ class QHASim(nn.Module):
         for L in range(self.L):
             for w in range(n):
                 psi = apply_1q(psi, Hm, w, n)
-            psi = psi * rz_diag_all(self.enc_w[L][None, :] * x, Z)
+            phi = self.enc_w[L][None, :] * x
+            if self.bias_w is not None:
+                phi = phi + self.bias_w[L][None, :]
+            psi = psi * rz_diag_all(phi, Z)
             if self.ZZ is not None:
                 ang = -0.5 * (self.ZZ @ self.zz_w[L])                       # IsingZZ = exp(-i th/2 ZZ)
                 psi = psi * torch.polar(torch.ones_like(ang), ang)[None, :]

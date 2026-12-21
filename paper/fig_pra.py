@@ -1,11 +1,11 @@
 """Fig. 3 (Clifford couplings in training) and Fig. 5 (scaling, gradients, noise) of the PRA version,
 from results/pra (validation protocol, eight seeds; the learning rate is chosen per setting by mean
-validation accuracy), results/sweep (n=12, L=3 reference runs) and results/noise/noise_sweep.jsonl."""
+validation accuracy), results/rev2/edge.jsonl (single detuned coupling), results/sweep (n=12, L=3 reference runs) and results/noise/noise_sweep.jsonl."""
 import json, glob, collections, numpy as np
 from common import *
 P = RES + 'pra/'
-def load(pat, key):
-    g = collections.defaultdict(lambda: collections.defaultdict(dict)); fs = glob.glob(P + pat); assert fs, pat
+def load(pat, key, d=None):
+    g = collections.defaultdict(lambda: collections.defaultdict(dict)); fs = glob.glob((d or P) + pat); assert fs, pat
     for f in fs:
         for l in open(f):
             r = json.loads(l); g[key(r)][r['lr']][r['seed']] = r
@@ -27,7 +27,7 @@ C = load('clifford.jsonl', lambda r: (r['n'], r['cfg']['L'], r['k']))
 for k in (4, 5, 6): C[(12, 3, k)] = ref('qha_cz', k)
 D = load('detune.jsonl', lambda r: round(np.pi / 2 - r['cfg']['zz_fixed'], 3))
 D[0.0] = ref('qha_cz', 5)
-fig, ax = plt.subplots(1, 2, figsize=(7.0, 2.15), gridspec_kw=dict(width_ratios=[1.25, 1]))
+fig, ax = plt.subplots(1, 2, figsize=(7.0, 2.35), gridspec_kw=dict(width_ratios=[1.25, 1]))
 sets = [((12, 3), BLUE, ''), ((12, 4), ORANGE, ''), ((13, 3), AQUA, '//'), ((13, 4), MAG, '//')]
 forbid = lambda n, L, k: k % 2 == 1 and (n % 2 == 1 or L <= 3)      # Prop. 1: odd n any L; even n, L<=3
 for j, ((n, L), c, h) in enumerate(sets):
@@ -40,10 +40,16 @@ ax[0].set_xticks(range(3)); ax[0].set_xticklabels(['$k=4$', '$k=5$', '$k=6$']); 
 ax[0].set_ylabel('supports solved (of 8)'); ax[0].set_title('(a) all couplings $\\pi/2$; x: forbidden by Prop. 1', loc='left')
 ax[0].legend(loc='upper center', bbox_to_anchor=(.5, -.13), ncol=4, fontsize=6.6, handlelength=1.2, columnspacing=.8); ax[0].grid(axis='x', visible=False)
 ds = sorted(D); ys = [D[d] for d in ds]; report['detune k=5'] = {d: f'{D[d].mean():.2f} ({solved(D[d])}/8)' for d in ds}
-xs = np.array([max(d, 0.01) for d in ds]); draw(ax[1], xs, ys, BLUE, 'o', None)
-g = np.linspace(.01, .7, 200); ax[1].set_xscale('log'); ax[1].set_xticks([0.01, 0.03, 0.1, 0.3, 0.6]); ax[1].set_xticklabels(['0', '0.03', '0.1', '0.3', '0.6'])
-ax[1].axhline(.5, color=GREY, lw=.8, ls='--'); ax[1].set_ylim(.4, 1.04); ax[1].set_xlabel('detuning $\\delta$ of every coupling, $\\gamma=\\pi/2-\\delta$')
+X0 = .012; xs = np.array([max(d, X0) for d in ds]); draw(ax[1], xs, ys, BLUE, 'o', 'every coupling')
+# single detuned edge (block 2, between r in S and d not in S), results/rev2
+E = load('edge.jsonl', lambda r: round(float(r['name'].split('_')[1]), 3), RES + 'rev2/')
+E[0.0] = ref('qha_cz', 5); es = sorted(E); report['edge k=5'] = {d: f'{E[d].mean():.2f} ({solved(E[d])}/8)' for d in es}
+draw(ax[1], np.array([max(d, X0) for d in es]) * 1.06, [E[d] for d in es], ORANGE, 's', 'one coupling', ls='--')
+ax[1].set_xscale('log'); tk = [X0, 0.03, 0.1, 0.3, 0.6, np.pi / 2]
+ax[1].set_xticks(tk); ax[1].set_xticklabels(['0', '0.03', '0.1', '0.3', '0.6', '$\\pi/2$'])
+ax[1].axhline(.5, color=GREY, lw=.8, ls=':'); ax[1].set_ylim(.4, 1.04); ax[1].set_xlabel('detuning $\\delta$, coupling $\\gamma=\\pi/2-\\delta$')
 ax[1].set_title('(b) $n=12$, $L=3$, $k=5$', loc='left'); ax[1].minorticks_off(); ax[1].set_ylabel('test accuracy')
+ax[1].legend(loc='upper center', bbox_to_anchor=(.5, -.3), ncol=2, fontsize=6.6, handlelength=1.8)
 fig.tight_layout(); fig.savefig(OUT + 'clifford.pdf')
 # ---------------- Fig. 5 ----------------
 N = load('scale_n.jsonl', lambda r: (r['n'], r['k']))
