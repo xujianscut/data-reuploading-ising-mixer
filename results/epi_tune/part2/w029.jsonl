@@ -1,1 +1,0 @@
-{"fam": "tiny_mlp", "cfg": {"kind": "tiny"}, "k": 2, "noise": 0.1, "seed": 0, "lr": 0.001, "epochs": 45, "wd": 0.001, "params": 302, "best_val": 0.9025, "val_selected_test": 0.892, "final_test": 0.894, "grad_exact": 1, "perm_exact": 1, "grad_prec": 1.0, "perm_prec": 1.0, "support": [7, 9], "secs": 22.7}

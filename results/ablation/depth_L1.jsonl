@@ -1,3 +1,0 @@
-{"model": "quantum", "task": "parity", "n": 12, "k": 4, "seed": 0, "params": 116, "best_acc": 0.5064, "secs": 454.1, "support": [3, 5, 7, 6]}
-{"model": "quantum", "task": "parity", "n": 12, "k": 4, "seed": 1, "params": 116, "best_acc": 0.5015, "secs": 459.6, "support": [8, 5, 11, 4]}
-{"model": "quantum", "task": "parity", "n": 12, "k": 4, "seed": 2, "params": 116, "best_acc": 0.5003, "secs": 509.8, "support": [3, 7, 1, 2]}

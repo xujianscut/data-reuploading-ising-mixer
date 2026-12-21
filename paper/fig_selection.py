@@ -21,9 +21,11 @@ if not os.path.exists(c):
     rng=np.random.default_rng(0); R=10
     out={k:np.mean([weights(L,fx,rng) for _ in range(R)],0).tolist() for k,L,fx in [('rand3',3,False),('cl3',3,True),('cl4',4,True)]}; json.dump(out,open(c,'w'))
 o=json.load(open(c)); [print(k,np.array2string(np.array(v),precision=1)) for k,v in o.items()]
-fig,ax=plt.subplots(figsize=(3.4,2.35)); x=np.arange(1,11); fl=1e-10
+fig,ax=plt.subplots(figsize=(3.4,2.35)); x=np.arange(1,13); fl=1e-18
 for k,col,m,l in [('rand3',GREY,'^','random couplings, $L=3$'),('cl3',BLUE,'o',r'$\gamma=\pi/2$, $L=3$'),('cl4',ORANGE,'s',r'$\gamma=\pi/2$, $L=4$')]:
-    y=np.array(o[k])[1:11]; ok=y>1e-11; assert ok.all() or k=='cl3'; ax.plot(x[ok],y[ok],ls='none' if k=='cl3' else '-',lw=1,color=col,marker=m,label=l,mec='white',mew=.4)
-    if (~ok).any(): ax.plot(x[~ok],np.full((~ok).sum(),fl),ls='none',marker=m,mfc='white',mec=col,mew=1)
-ax.set_yscale('log'); ax.set_ylim(3e-11,3e0); ax.axhline(fl,color=GREY,lw=.6,ls=':'); ax.set_yticks([1e-10,1e-8,1e-6,1e-4,1e-2]); ax.set_yticklabels(['0','$10^{-8}$','$10^{-6}$','$10^{-4}$','$10^{-2}$']); ax.minorticks_off()
+    y=np.array(o[k])[1:13]; zero=(x%2==1)&(x>=3) if k=='cl3' else np.zeros(12,bool)   # zeros proved by Prop. 1(b)
+    assert (y[zero]<1e-13).all() and (y[~zero]>1e-14).all()
+    ax.plot(x[~zero],y[~zero],ls='none' if k=='cl3' else '-',lw=1,color=col,marker=m,label=l,mec='white',mew=.4)
+    if zero.any(): ax.plot(x[zero],np.full(zero.sum(),fl),ls='none',marker=m,mfc='white',mec=col,mew=1)
+ax.set_yscale('log'); ax.set_ylim(3e-19,3e0); ax.axhline(fl,color=GREY,lw=.6,ls=':'); ax.set_yticks([1e-18,1e-14,1e-10,1e-6,1e-2]); ax.set_yticklabels(['0','$10^{-14}$','$10^{-10}$','$10^{-6}$','$10^{-2}$']); ax.minorticks_off()
 ax.set_xticks(x); ax.set_xlabel('Fourier degree $|S|$'); ax.set_ylabel('Fourier weight'); ax.legend(loc='upper right',ncol=1,fontsize=7,borderaxespad=0); fig.tight_layout(); fig.savefig(OUT+'selection.pdf')

@@ -14,7 +14,7 @@ for lab,c,m,ms in fam:
         A.plot(ks,[a(x,k).mean() for k in ks],color=c,marker=m,lw=2.2 if x=='attn1' else 1.2,alpha=1 if last else .6,label=lab if last else None,mec='white',mew=.5,clip_on=False)
 A.axhline(.5,ls='--',color=GREY,lw=.8); A.text(4,.51,'chance',color=GREY,fontsize=7.5)
 A.set_xticks(ks); A.set_ylim(.45,1.03); A.set_xlabel('interaction order $k$'); A.set_ylabel('mean test accuracy'); A.set_title('(a) accuracy versus order',loc='left')
-pos=[('softmax','attn1',0,BLUE,'s'),('Performer','performer_block',1,BLUE,'s'),('polynomial','poly_block',2,BLUE,'s'),('HOT','hot_block',3,BLUE,'s'),
+pos=[('softmax','attn1',0,BLUE,'s'),('Performer','performer_block',1,BLUE,'s'),('polynomial','poly_block',2,BLUE,'s'),('product','hot_block',3,BLUE,'s'),
 ('2-layer','deep_attn',4.5,ORANGE,'D'),('FNet','fnet',6,AQUA,'v'),('MLP-Mixer','mixer_s',7.5,YELLOW,'^'),('MLP','tiny_mlp',8.5,YELLOW,'^'),('HOFM','hofm_all_r2',9.5,YELLOW,'^'),
 ('VQC','vqc_ring_L3',11,MAG,'o'),('DRIM','qha',12,MAG,'o')]
 off=np.linspace(-.28,.28,8)

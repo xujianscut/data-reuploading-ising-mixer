@@ -1,1 +1,0 @@
-{"fam": "qha", "cfg": {"kind": "qha"}, "k": 4, "noise": 0.05, "seed": 1, "lr": 0.02, "epochs": 45, "wd": 0.0, "params": 296, "best_val": 0.9597, "val_selected_test": 0.959, "final_test": 0.959, "grad_exact": 0, "perm_exact": 1, "grad_prec": 0.75, "perm_prec": 1.0, "support": [4, 5, 8, 11], "secs": 78.6, "task": "lpn"}

@@ -1,1 +1,0 @@
-{"fam": "mlp", "cfg": {"kind": "mlp"}, "k": 2, "noise": 0.1, "seed": 0, "lr": 0.001, "epochs": 200, "wd": 0.001, "params": 9282, "best_val": 0.9025, "val_selected_test": 0.8935, "final_test": 0.822, "grad_exact": 1, "perm_exact": 1, "grad_prec": 1.0, "perm_prec": 1.0, "support": [7, 9], "secs": 23.0}

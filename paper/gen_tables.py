@@ -2,7 +2,7 @@
 import json,os,numpy as np
 HERE=os.path.dirname(os.path.abspath(__file__))+'/'
 d=json.load(open(HERE+'suite.json'))
-G=[('Attention (pairwise or kernelized scores, value average)',[('attn1','softmax, 1 layer, width tuned'),('performer_block','Performer (linear) attention'),('poly_block','polynomial-kernel attention'),('hot_block','higher-order (HOT-style) attention'),('performer','Performer, mixing layer only'),('polyattn','polynomial kernel, mixing layer only'),('hotattn','HOT-style, mixing layer only'),('deep_attn','softmax, 2-layer Transformer')]),
+G=[('Attention (pairwise or kernelized scores, value average)',[('attn1','softmax, 1 layer, width tuned'),('performer_block','Performer (linear) attention'),('poly_block','polynomial-kernel attention'),('hot_block','product of softmax maps'),('performer','Performer, mixing layer only'),('polyattn','polynomial kernel, mixing layer only'),('hotattn','product of maps, mixing layer only'),('deep_attn','softmax, 2-layer Transformer')]),
 ('Token mixers without attention scores',[('fnet','FNet (fixed Fourier mixing)'),('mixer_s','MLP-Mixer (learned token MLP)')]),
 ('Dense and explicit high-order classical models',[('tiny_mlp','MLP, 1 hidden layer'),('mlp3','MLP, 3 hidden layers'),('hofm_d6only_r1','HOFM, degree 6 only, rank 1'),('hofm_all_r1','HOFM, degrees 2--6, rank 1'),('hofm_all_r2','HOFM, degrees 2--6, rank 2'),('hofm_all_r8','HOFM, degrees 2--6, rank 8')]),
 ('Circuits (data re-uploading and entangler)',[('vqc_ring_L3','generic circuit, CNOT ring, $L=3$'),('vqc_all_L3','generic circuit, CNOT all-to-all, $L=3$'),('vqc_ring_L8','generic circuit, CNOT ring, $L=8$'),('qha_frozenzz','DRIM, couplings frozen at random'),('qha_cz',r'DRIM, couplings fixed to $\pi/2$'),('qha','DRIM')])]

@@ -53,15 +53,18 @@ def main():
     ap.add_argument("--epochs", type=int, default=100)
     ap.add_argument("--bs", type=int, default=128)
     ap.add_argument("--n", type=int, default=12)
+    ap.add_argument("--n_train", type=int, default=2500)   # training + validation sequences
+    ap.add_argument("--n_test", type=int, default=1500)
     ap.add_argument("--protocol", default="val", choices=["val", "full"])
     ap.add_argument("--out", required=True)
     ap.add_argument("--device", default="cuda")
     a = ap.parse_args()
     cfg = json.loads(a.cfg)
     torch.manual_seed(a.seed); np.random.seed(a.seed)
-    Xtr, ytr, Xte, yte, S = make_parity_dataset(a.n, a.k, 2500, 1500, a.seed, task="parity")
+    Xtr, ytr, Xte, yte, S = make_parity_dataset(a.n, a.k, a.n_train, a.n_test, a.seed, task="parity")
     if a.protocol == "val":
-        Xva, yva = Xtr[2000:], ytr[2000:]; Xtr, ytr = Xtr[:2000], ytr[:2000]
+        m = int(round(0.8 * Xtr.shape[0]))     # 80/20 train/validation split (2000/500 by default)
+        Xva, yva = Xtr[m:], ytr[m:]; Xtr, ytr = Xtr[:m], ytr[:m]
     torch.manual_seed(a.seed)
     model = build(cfg, a.n, a.seed).to(a.device)
     dev = a.device
@@ -86,7 +89,8 @@ def main():
                 best_val, sel_test = va, te
         curve.append(round(te, 4))
     tr = evaluate(model, Xtr, ytr)
-    rec = dict(name=a.name, cfg=cfg, k=a.k, seed=a.seed, lr=a.lr, epochs=a.epochs, protocol=a.protocol,
+    rec = dict(name=a.name, cfg=cfg, n=a.n, n_train=int(Xtr.shape[0]), n_val=int(Xva.shape[0]) if a.protocol == "val" else 0,
+               n_test=int(Xte.shape[0]), k=a.k, seed=a.seed, lr=a.lr, epochs=a.epochs, protocol=a.protocol,
                params=count_params(model), final_test=round(te, 4), final_train=round(tr, 4),
                val_selected_test=None if sel_test is None else round(sel_test, 4),
                best_val=None if a.protocol != "val" else round(best_val, 4),
