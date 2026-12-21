@@ -1,0 +1,17 @@
+{
+  "ckpt": "hw_head_n8k3.pt",
+  "backend": "ibm_aachen",
+  "n": 8,
+  "q_layers": 2,
+  "support": [
+    4,
+    7,
+    5
+  ],
+  "n_eval": 100,
+  "shots": 2048,
+  "sim_acc": 1.0,
+  "hw_acc": 1.0,
+  "sim_hw_corr": 0.9080147312164788,
+  "depth": 465
+}

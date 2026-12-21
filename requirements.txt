@@ -1,0 +1,11 @@
+# versions used for the paper (Python 3.10)
+numpy==2.2.*
+scipy
+torch==2.5.1
+pennylane==0.42.3
+scikit-learn==1.7.2
+matplotlib==3.10.8
+# hardware runs only
+qiskit==2.4.1
+qiskit-ibm-runtime==0.47.0
+qiskit-aer==0.17.2

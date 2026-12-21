@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ibm_tok
+src/res/
+src/logs/
+src/jobs*.txt
+paper/figures/

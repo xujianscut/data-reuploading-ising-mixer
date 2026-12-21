@@ -1,0 +1,14 @@
+{"entangler": "all", "n": 4, "layers": 3, "var": 0.021985777337193993, "n_samples": 400}
+{"entangler": "all", "n": 6, "layers": 3, "var": 0.007101263793797196, "n_samples": 400}
+{"entangler": "all", "n": 8, "layers": 3, "var": 0.0017450703273041478, "n_samples": 400}
+{"entangler": "all", "n": 10, "layers": 3, "var": 0.0004942060632272041, "n_samples": 400}
+{"entangler": "all", "n": 12, "layers": 3, "var": 0.000121066331910865, "n_samples": 400}
+{"entangler": "all", "n": 14, "layers": 3, "var": 2.1688377606781262e-05, "n_samples": 400}
+{"entangler": "ring", "n": 4, "layers": 2, "var": 0.05049437168157116, "n_samples": 400}
+{"entangler": "ring", "n": 6, "layers": 3, "var": 0.04188595161641834, "n_samples": 400}
+{"entangler": "ring", "n": 8, "layers": 3, "var": 0.03532606702244474, "n_samples": 400}
+{"entangler": "ring", "n": 10, "layers": 4, "var": 0.038224457572692334, "n_samples": 400}
+{"entangler": "ring", "n": 12, "layers": 4, "var": 0.035229709386426826, "n_samples": 400}
+{"entangler": "ring", "n": 14, "layers": 4, "var": 0.0308873164589985, "n_samples": 400}
+{"fit": {"exp_slope_per_qubit": 0.6869076930312905, "exp_sse": 0.12533406125734292, "poly_exponent": 5.378710881290659, "poly_sse": 1.8106596004494828, "better": "exponential", "entangler": "all"}}
+{"fit": {"exp_slope_per_qubit": 0.041398700712895704, "exp_sse": 0.024193275774195614, "poly_exponent": 0.342899967726177, "poly_sse": 0.016775174527074794, "better": "polynomial", "entangler": "ring"}}

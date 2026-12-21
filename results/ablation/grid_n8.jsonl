@@ -1,0 +1,24 @@
+{"model": "classical", "task": "parity", "n": 8, "k": 2, "seed": 0, "params": 1858, "best_acc": 0.7184, "secs": 1.8, "support": [5, 7]}
+{"model": "quantum", "task": "parity", "n": 8, "k": 2, "seed": 0, "params": 150, "best_acc": 1.0, "secs": 17.7, "support": [5, 7]}
+{"model": "classical", "task": "parity", "n": 8, "k": 2, "seed": 1, "params": 1858, "best_acc": 0.5146, "secs": 0.4, "support": [3, 4]}
+{"model": "quantum", "task": "parity", "n": 8, "k": 2, "seed": 1, "params": 150, "best_acc": 1.0, "secs": 16.8, "support": [3, 4]}
+{"model": "classical", "task": "parity", "n": 8, "k": 2, "seed": 2, "params": 1858, "best_acc": 0.5437, "secs": 0.4, "support": [2, 5]}
+{"model": "quantum", "task": "parity", "n": 8, "k": 2, "seed": 2, "params": 150, "best_acc": 0.9806, "secs": 17.2, "support": [2, 5]}
+{"model": "classical", "task": "parity", "n": 8, "k": 3, "seed": 0, "params": 1858, "best_acc": 0.5049, "secs": 0.4, "support": [4, 7, 5]}
+{"model": "quantum", "task": "parity", "n": 8, "k": 3, "seed": 0, "params": 150, "best_acc": 0.6602, "secs": 16.4, "support": [4, 7, 5]}
+{"model": "classical", "task": "parity", "n": 8, "k": 3, "seed": 1, "params": 1858, "best_acc": 0.534, "secs": 0.4, "support": [3, 2, 6]}
+{"model": "quantum", "task": "parity", "n": 8, "k": 3, "seed": 1, "params": 150, "best_acc": 0.5437, "secs": 16.6, "support": [3, 2, 6]}
+{"model": "classical", "task": "parity", "n": 8, "k": 3, "seed": 2, "params": 1858, "best_acc": 0.5534, "secs": 0.4, "support": [1, 0, 5]}
+{"model": "quantum", "task": "parity", "n": 8, "k": 3, "seed": 2, "params": 150, "best_acc": 0.9709, "secs": 16.3, "support": [1, 0, 5]}
+{"model": "classical", "task": "parity", "n": 8, "k": 4, "seed": 0, "params": 1858, "best_acc": 0.5146, "secs": 0.4, "support": [2, 6, 4, 3]}
+{"model": "quantum", "task": "parity", "n": 8, "k": 4, "seed": 0, "params": 150, "best_acc": 0.4854, "secs": 16.3, "support": [2, 6, 4, 3]}
+{"model": "classical", "task": "parity", "n": 8, "k": 4, "seed": 1, "params": 1858, "best_acc": 0.534, "secs": 0.4, "support": [5, 3, 7, 2]}
+{"model": "quantum", "task": "parity", "n": 8, "k": 4, "seed": 1, "params": 150, "best_acc": 0.4854, "secs": 16.7, "support": [5, 3, 7, 2]}
+{"model": "classical", "task": "parity", "n": 8, "k": 4, "seed": 2, "params": 1858, "best_acc": 0.534, "secs": 0.4, "support": [2, 4, 0, 1]}
+{"model": "quantum", "task": "parity", "n": 8, "k": 4, "seed": 2, "params": 150, "best_acc": 0.9903, "secs": 17.1, "support": [2, 4, 0, 1]}
+{"model": "classical", "task": "parity", "n": 8, "k": 5, "seed": 0, "params": 1858, "best_acc": 0.5146, "secs": 0.4, "support": [4, 5, 1, 2, 3]}
+{"model": "quantum", "task": "parity", "n": 8, "k": 5, "seed": 0, "params": 150, "best_acc": 0.5243, "secs": 16.8, "support": [4, 5, 1, 2, 3]}
+{"model": "classical", "task": "parity", "n": 8, "k": 5, "seed": 1, "params": 1858, "best_acc": 0.5437, "secs": 0.4, "support": [2, 0, 4, 6, 1]}
+{"model": "quantum", "task": "parity", "n": 8, "k": 5, "seed": 1, "params": 150, "best_acc": 0.4757, "secs": 16.2, "support": [2, 0, 4, 6, 1]}
+{"model": "classical", "task": "parity", "n": 8, "k": 5, "seed": 2, "params": 1858, "best_acc": 0.5631, "secs": 0.4, "support": [2, 0, 3, 1, 7]}
+{"model": "quantum", "task": "parity", "n": 8, "k": 5, "seed": 2, "params": 150, "best_acc": 0.4369, "secs": 16.7, "support": [2, 0, 3, 1, 7]}

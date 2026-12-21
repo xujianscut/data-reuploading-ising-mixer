@@ -1,0 +1,6 @@
+{"p": 0.0, "acc": 1.0, "n": 8, "q_layers": 2, "n_eval": 100}
+{"p": 0.005, "acc": 1.0, "n": 8, "q_layers": 2, "n_eval": 100}
+{"p": 0.01, "acc": 1.0, "n": 8, "q_layers": 2, "n_eval": 100}
+{"p": 0.02, "acc": 1.0, "n": 8, "q_layers": 2, "n_eval": 100}
+{"p": 0.05, "acc": 0.51, "n": 8, "q_layers": 2, "n_eval": 100}
+{"p": 0.1, "acc": 0.51, "n": 8, "q_layers": 2, "n_eval": 100}

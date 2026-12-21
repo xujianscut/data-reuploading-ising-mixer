@@ -1,0 +1,6 @@
+{"model": "classical", "task": "parity", "n": 10, "k": 3, "seed": 0, "params": 1890, "best_acc": 0.5073, "secs": 3.2, "support": [5, 9, 6]}
+{"model": "quantum", "task": "parity", "n": 10, "k": 3, "seed": 0, "params": 217, "best_acc": 1.0, "secs": 171.7, "support": [5, 9, 6]}
+{"model": "classical", "task": "parity", "n": 10, "k": 3, "seed": 1, "params": 1890, "best_acc": 0.5122, "secs": 1.5, "support": [4, 3, 7]}
+{"model": "quantum", "task": "parity", "n": 10, "k": 3, "seed": 1, "params": 217, "best_acc": 1.0, "secs": 141.3, "support": [4, 3, 7]}
+{"model": "classical", "task": "parity", "n": 10, "k": 3, "seed": 2, "params": 1890, "best_acc": 0.5073, "secs": 1.5, "support": [2, 1, 6]}
+{"model": "quantum", "task": "parity", "n": 10, "k": 3, "seed": 2, "params": 217, "best_acc": 1.0, "secs": 140.3, "support": [2, 1, 6]}

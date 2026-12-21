@@ -1,0 +1,1 @@
+{"model": "quantum", "task": "parity", "n": 10, "k": 3, "seed": 0, "params": 152, "best_acc": 1.0, "secs": 261.3, "support": [5, 9, 6]}

@@ -1,0 +1,18 @@
+{"entangler": "all", "n": 4, "layers": 3, "var": 0.022169311257579594, "n_samples": 300}
+{"entangler": "all", "n": 6, "layers": 3, "var": 0.007125873551147524, "n_samples": 300}
+{"entangler": "all", "n": 8, "layers": 3, "var": 0.0017838061835934779, "n_samples": 300}
+{"entangler": "all", "n": 10, "layers": 3, "var": 0.0005478664224855974, "n_samples": 300}
+{"entangler": "all", "n": 12, "layers": 3, "var": 0.00013190055835486723, "n_samples": 300}
+{"entangler": "ring", "n": 4, "layers": 2, "var": 0.048478859337232505, "n_samples": 300}
+{"entangler": "ring", "n": 6, "layers": 3, "var": 0.04309351258563382, "n_samples": 300}
+{"entangler": "ring", "n": 8, "layers": 3, "var": 0.03598201382291372, "n_samples": 300}
+{"entangler": "ring", "n": 10, "layers": 4, "var": 0.039021138946029564, "n_samples": 300}
+{"entangler": "ring", "n": 12, "layers": 4, "var": 0.03396162783609237, "n_samples": 300}
+{"entangler": "butterfly", "n": 4, "layers": 2, "var": 0.042185502914503674, "n_samples": 300}
+{"entangler": "butterfly", "n": 6, "layers": 3, "var": 0.016730432315009966, "n_samples": 300}
+{"entangler": "butterfly", "n": 8, "layers": 3, "var": 0.01385294921081724, "n_samples": 300}
+{"entangler": "butterfly", "n": 10, "layers": 4, "var": 0.003945936150838571, "n_samples": 300}
+{"entangler": "butterfly", "n": 12, "layers": 4, "var": 0.003871955372628729, "n_samples": 300}
+{"fit": {"exp_slope_per_qubit": 0.6407143992152797, "exp_sse": 0.02160557592266491, "poly_exponent": 4.592250622872232, "poly_sse": 0.5708588838415796, "better": "exponential", "entangler": "all"}}
+{"fit": {"exp_slope_per_qubit": 0.04055309898328893, "exp_sse": 0.015175724548056792, "poly_exponent": 0.3036274723185618, "poly_sse": 0.011576219213544004, "better": "polynomial", "entangler": "ring"}}
+{"fit": {"exp_slope_per_qubit": 0.3110588549821277, "exp_sse": 0.3056788269203207, "poly_exponent": 2.2718383880859787, "poly_sse": 0.29164165785431073, "better": "polynomial", "entangler": "butterfly"}}

@@ -1,0 +1,16 @@
+{"model": "classical", "n": 12, "k": 2, "seed": 0, "params": 1922, "best_acc": 1.0, "secs": 5.2, "support": [9, 7]}
+{"model": "quantum", "n": 12, "k": 2, "seed": 0, "params": 296, "best_acc": 1.0, "secs": 2202.7, "support": [9, 7]}
+{"model": "classical", "n": 12, "k": 2, "seed": 1, "params": 1922, "best_acc": 1.0, "secs": 5.0, "support": [5, 6]}
+{"model": "quantum", "n": 12, "k": 2, "seed": 1, "params": 296, "best_acc": 1.0, "secs": 2234.3, "support": [5, 6]}
+{"model": "classical", "n": 12, "k": 2, "seed": 2, "params": 1922, "best_acc": 1.0, "secs": 4.9, "support": [3, 9]}
+{"model": "quantum", "n": 12, "k": 2, "seed": 2, "params": 296, "best_acc": 1.0, "secs": 2372.1, "support": [3, 9]}
+{"model": "classical", "task": "parity", "n": 12, "k": 2, "seed": 3, "params": 1922, "best_acc": 1.0, "secs": 6.5, "support": [1, 8]}
+{"model": "quantum", "task": "parity", "n": 12, "k": 2, "seed": 3, "params": 296, "best_acc": 1.0, "secs": 1297.6, "support": [1, 8]}
+{"model": "classical", "task": "parity", "n": 12, "k": 2, "seed": 4, "params": 1922, "best_acc": 1.0, "secs": 4.1, "support": [7, 11]}
+{"model": "quantum", "task": "parity", "n": 12, "k": 2, "seed": 4, "params": 296, "best_acc": 1.0, "secs": 1294.7, "support": [7, 11]}
+{"model": "classical", "task": "parity", "n": 12, "k": 2, "seed": 5, "params": 1922, "best_acc": 1.0, "secs": 4.1, "support": [9, 7]}
+{"model": "quantum", "task": "parity", "n": 12, "k": 2, "seed": 5, "params": 296, "best_acc": 1.0, "secs": 1296.8, "support": [9, 7]}
+{"model": "classical", "task": "parity", "n": 12, "k": 2, "seed": 6, "params": 1922, "best_acc": 1.0, "secs": 4.3, "support": [4, 6]}
+{"model": "quantum", "task": "parity", "n": 12, "k": 2, "seed": 6, "params": 296, "best_acc": 1.0, "secs": 1294.0, "support": [4, 6]}
+{"model": "classical", "task": "parity", "n": 12, "k": 2, "seed": 7, "params": 1922, "best_acc": 1.0, "secs": 4.1, "support": [10, 7]}
+{"model": "quantum", "task": "parity", "n": 12, "k": 2, "seed": 7, "params": 296, "best_acc": 1.0, "secs": 1307.8, "support": [10, 7]}

@@ -1,0 +1,16 @@
+{"model": "classical", "n": 12, "k": 4, "seed": 0, "params": 1922, "best_acc": 0.5047, "secs": 5.1, "support": [3, 5, 7, 6]}
+{"model": "quantum", "n": 12, "k": 4, "seed": 0, "params": 296, "best_acc": 1.0, "secs": 2138.7, "support": [3, 5, 7, 6]}
+{"model": "classical", "n": 12, "k": 4, "seed": 1, "params": 1922, "best_acc": 0.514, "secs": 6.7, "support": [8, 5, 11, 4]}
+{"model": "quantum", "n": 12, "k": 4, "seed": 1, "params": 296, "best_acc": 1.0, "secs": 2203.0, "support": [8, 5, 11, 4]}
+{"model": "classical", "n": 12, "k": 4, "seed": 2, "params": 1922, "best_acc": 0.508, "secs": 5.9, "support": [3, 7, 1, 2]}
+{"model": "quantum", "n": 12, "k": 4, "seed": 2, "params": 296, "best_acc": 1.0, "secs": 2405.9, "support": [3, 7, 1, 2]}
+{"model": "classical", "task": "parity", "n": 12, "k": 4, "seed": 3, "params": 1922, "best_acc": 0.5093, "secs": 10.8, "support": [2, 0, 1, 7]}
+{"model": "quantum", "task": "parity", "n": 12, "k": 4, "seed": 3, "params": 296, "best_acc": 1.0, "secs": 2133.4, "support": [2, 0, 1, 7]}
+{"model": "classical", "task": "parity", "n": 12, "k": 4, "seed": 4, "params": 1922, "best_acc": 0.632, "secs": 5.1, "support": [6, 9, 10, 11]}
+{"model": "quantum", "task": "parity", "n": 12, "k": 4, "seed": 4, "params": 296, "best_acc": 1.0, "secs": 1406.3, "support": [6, 9, 10, 11]}
+{"model": "classical", "task": "parity", "n": 12, "k": 4, "seed": 5, "params": 1922, "best_acc": 0.5153, "secs": 4.9, "support": [6, 0, 9, 8]}
+{"model": "quantum", "task": "parity", "n": 12, "k": 4, "seed": 5, "params": 296, "best_acc": 1.0, "secs": 1374.6, "support": [6, 0, 9, 8]}
+{"model": "classical", "task": "parity", "n": 12, "k": 4, "seed": 6, "params": 1922, "best_acc": 0.78, "secs": 4.4, "support": [4, 10, 5, 11]}
+{"model": "quantum", "task": "parity", "n": 12, "k": 4, "seed": 6, "params": 296, "best_acc": 1.0, "secs": 1380.4, "support": [4, 10, 5, 11]}
+{"model": "classical", "task": "parity", "n": 12, "k": 4, "seed": 7, "params": 1922, "best_acc": 0.51, "secs": 4.4, "support": [8, 6, 10, 7]}
+{"model": "quantum", "task": "parity", "n": 12, "k": 4, "seed": 7, "params": 296, "best_acc": 1.0, "secs": 1378.3, "support": [8, 6, 10, 7]}
