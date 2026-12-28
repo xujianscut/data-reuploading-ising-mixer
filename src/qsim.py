@@ -122,16 +122,24 @@ class QHASim(nn.Module):
 class GenericVQC(nn.Module):
     """Standard hardware-efficient data re-uploading VQC (Perez-Salinas-style / Schuld et al.):
     per layer: RX(enc_w*x) per wire, trainable RY,RZ per wire, fixed CNOT entangler
-    (ring or all-to-all ladder). Readout <Z_w> -> Linear. No trainable two-qubit parameters."""
+    (ring or all-to-all ladder). Readout <Z_w> -> Linear. No trainable two-qubit parameters.
+    rz="train" is the generic circuit; rz="none" removes the RZ layer, which leaves only real trainable
+    and entangling gates; rz="T" replaces it by a fixed T gate (RZ(pi/4)) on every wire."""
 
-    def __init__(self, n, n_layers=3, cnot="ring", seed_init=None):
+    def __init__(self, n, n_layers=3, cnot="ring", seed_init=None, rz="train"):
         super().__init__()
         self.n, self.L = n, n_layers
         g = torch.Generator().manual_seed(seed_init) if seed_init is not None else None
         u = lambda *s: torch.rand(*s, generator=g) * 2 * math.pi
         self.enc_w = nn.Parameter(u(n_layers, n))
         self.ry = nn.Parameter(u(n_layers, n))
-        self.rz = nn.Parameter(u(n_layers, n))
+        rz0 = u(n_layers, n)
+        if rz == "train":
+            self.rz = nn.Parameter(rz0)
+        elif rz in ("none", "T"):
+            self.register_buffer("rz", torch.full((n_layers, n), 0.0 if rz == "none" else math.pi / 4))
+        else:
+            raise ValueError(rz)
         self.head = nn.Linear(n, 2)
         self.register_buffer("Z", zmat(n, "cpu"))
         if cnot == "ring":

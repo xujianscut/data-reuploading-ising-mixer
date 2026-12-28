@@ -19,7 +19,7 @@ def build(cfg, n, seed):
         return QHASim(n, cfg.get("L", 3), cfg.get("ent", "all"), train_zz=cfg.get("train_zz", True),
                       zz_fixed=cfg.get("zz_fixed"), phase_bias=cfg.get("phase_bias", False))
     if kind == "vqc":
-        return GenericVQC(n, cfg.get("L", 3), cnot=cfg.get("cnot", "ring"))
+        return GenericVQC(n, cfg.get("L", 3), cnot=cfg.get("cnot", "ring"), rz=cfg.get("rz", "train"))
     if kind == "mixer":
         return MLPMixer(n, d=cfg["d"], h_tok=cfg["ht"], h_ch=cfg["hc"], blocks=cfg.get("blocks", 1))
     if kind == "fnet":

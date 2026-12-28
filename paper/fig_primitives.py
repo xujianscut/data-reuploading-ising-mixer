@@ -1,7 +1,7 @@
 import json,numpy as np; from common import *
 d=json.load(open(HERE+'suite.json')); assert len(d)>=80
 a=lambda m,k: np.array(d[f'{m}|{k}']['acc'])
-fig,(A,B)=plt.subplots(1,2,figsize=(7.0,2.75),gridspec_kw=dict(width_ratios=[1,1.45]))
+fig,(A,B)=plt.subplots(1,2,figsize=(6.02,3.1),gridspec_kw=dict(width_ratios=[1,1.45]))
 ks=[4,5,6]
 fam=[('attention, 1 layer',BLUE,'s',['performer_block','poly_block','hot_block','attn1']),
      ('attention, 2 layers',ORANGE,'D',['deep_attn']),
@@ -25,5 +25,5 @@ for lab,x,p,c,m in pos:
 B.axhline(.5,ls='--',color=GREY,lw=.8); B.axhline(.9,ls=':',color=GREY,lw=.8)
 B.set_xticks([p[2] for p in pos]); B.set_xticklabels([p[0] for p in pos],rotation=40,ha='right',rotation_mode='anchor'); B.grid(axis='x',visible=False)
 B.set_ylim(.42,1.1); B.set_yticks([.5,.6,.7,.8,.9,1.]); B.set_ylabel('test accuracy'); B.set_title('(b) every seed at $k=6$',loc='left')
-fig.tight_layout(rect=(0,.07,1,1)); h,l=A.get_legend_handles_labels(); fig.legend(h,l,ncol=5,loc='lower center',columnspacing=1.2,handletextpad=.4)
-fig.savefig(OUT+'primitives.pdf')
+fig.tight_layout(rect=(0,.12,1,1)); h,l=A.get_legend_handles_labels(); fig.legend(h,l,ncol=3,loc='lower center',columnspacing=1.2,handletextpad=.4)
+fig.savefig(OUT+'primitives.pdf',bbox_inches='tight',pad_inches=.01)

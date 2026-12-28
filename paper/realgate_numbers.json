@@ -1,0 +1,362 @@
+{
+ "none L=3 k=3": {
+  "params": 98,
+  "lr": 0.02,
+  "solved": 0,
+  "mean": 0.487,
+  "std": 0.017,
+  "best": 0.5087,
+  "cube_min": 0.5,
+  "cube_max": 0.5,
+  "any_lr": [
+   0,
+   0,
+   0
+  ]
+ },
+ "none L=3 k=4": {
+  "params": 98,
+  "lr": 0.005,
+  "solved": 8,
+  "mean": 1.0,
+  "std": 0.0,
+  "best": 1.0,
+  "cube_min": 1.0,
+  "cube_max": 1.0,
+  "any_lr": [
+   8,
+   8,
+   8
+  ]
+ },
+ "none L=3 k=5": {
+  "params": 98,
+  "lr": 0.02,
+  "solved": 0,
+  "mean": 0.488,
+  "std": 0.009,
+  "best": 0.5033,
+  "cube_min": 0.5,
+  "cube_max": 0.5,
+  "any_lr": [
+   0,
+   0,
+   0
+  ]
+ },
+ "none L=3 k=6": {
+  "params": 98,
+  "lr": 0.005,
+  "solved": 8,
+  "mean": 1.0,
+  "std": 0.0,
+  "best": 1.0,
+  "cube_min": 1.0,
+  "cube_max": 1.0,
+  "any_lr": [
+   8,
+   8,
+   8
+  ]
+ },
+ "T L=3 k=3": {
+  "params": 98,
+  "lr": 0.005,
+  "solved": 8,
+  "mean": 1.0,
+  "std": 0.0,
+  "best": 1.0,
+  "cube_min": 0.99902,
+  "cube_max": 1.0,
+  "any_lr": [
+   8,
+   8,
+   8
+  ]
+ },
+ "T L=3 k=4": {
+  "params": 98,
+  "lr": 0.005,
+  "solved": 8,
+  "mean": 0.999,
+  "std": 0.001,
+  "best": 1.0,
+  "cube_min": 0.99683,
+  "cube_max": 1.0,
+  "any_lr": [
+   8,
+   8,
+   8
+  ]
+ },
+ "T L=3 k=5": {
+  "params": 98,
+  "lr": 0.005,
+  "solved": 8,
+  "mean": 1.0,
+  "std": 0.0,
+  "best": 1.0,
+  "cube_min": 0.99902,
+  "cube_max": 1.0,
+  "any_lr": [
+   8,
+   8,
+   8
+  ]
+ },
+ "T L=3 k=6": {
+  "params": 98,
+  "lr": 0.008,
+  "solved": 8,
+  "mean": 1.0,
+  "std": 0.0,
+  "best": 1.0,
+  "cube_min": 0.49927,
+  "cube_max": 1.0,
+  "any_lr": [
+   7,
+   8,
+   7
+  ]
+ },
+ "train L=3 k=3": {
+  "params": 134,
+  "lr": 0.008,
+  "solved": 8,
+  "mean": 1.0,
+  "std": 0.001,
+  "best": 1.0,
+  "cube_min": 0.95117,
+  "cube_max": 1.0,
+  "any_lr": [
+   8,
+   8,
+   8
+  ]
+ },
+ "train L=3 k=4": {
+  "params": 134,
+  "lr": 0.005,
+  "solved": 8,
+  "mean": 1.0,
+  "std": 0.0,
+  "best": 1.0,
+  "cube_min": 1.0,
+  "cube_max": 1.0,
+  "any_lr": [
+   8,
+   8,
+   8
+  ]
+ },
+ "train L=3 k=5": {
+  "params": 134,
+  "lr": 0.005,
+  "solved": 8,
+  "mean": 1.0,
+  "std": 0.0,
+  "best": 1.0,
+  "cube_min": 1.0,
+  "cube_max": 1.0,
+  "any_lr": [
+   8,
+   8,
+   8
+  ]
+ },
+ "train L=3 k=6": {
+  "params": 134,
+  "lr": 0.005,
+  "solved": 8,
+  "mean": 1.0,
+  "std": 0.0,
+  "best": 1.0,
+  "cube_min": 0.99683,
+  "cube_max": 1.0,
+  "any_lr": [
+   8,
+   8,
+   8
+  ]
+ },
+ "none L=6 k=3": {
+  "params": 170,
+  "lr": 0.02,
+  "solved": 0,
+  "mean": 0.498,
+  "std": 0.008,
+  "best": 0.5073,
+  "cube_min": 0.5,
+  "cube_max": 0.5,
+  "any_lr": [
+   0,
+   0,
+   0
+  ]
+ },
+ "none L=6 k=4": {
+  "params": 170,
+  "lr": 0.005,
+  "solved": 8,
+  "mean": 1.0,
+  "std": 0.0,
+  "best": 1.0,
+  "cube_min": 0.99512,
+  "cube_max": 1.0,
+  "any_lr": [
+   8,
+   8,
+   8
+  ]
+ },
+ "none L=6 k=5": {
+  "params": 170,
+  "lr": 0.005,
+  "solved": 0,
+  "mean": 0.496,
+  "std": 0.013,
+  "best": 0.5127,
+  "cube_min": 0.5,
+  "cube_max": 0.5,
+  "any_lr": [
+   0,
+   0,
+   0
+  ]
+ },
+ "none L=6 k=6": {
+  "params": 170,
+  "lr": 0.005,
+  "solved": 8,
+  "mean": 1.0,
+  "std": 0.0,
+  "best": 1.0,
+  "cube_min": 0.99951,
+  "cube_max": 1.0,
+  "any_lr": [
+   8,
+   8,
+   8
+  ]
+ },
+ "T L=6 k=3": {
+  "params": 170,
+  "lr": 0.008,
+  "solved": 8,
+  "mean": 1.0,
+  "std": 0.001,
+  "best": 1.0,
+  "cube_min": 0.76294,
+  "cube_max": 1.0,
+  "any_lr": [
+   7,
+   8,
+   8
+  ]
+ },
+ "T L=6 k=4": {
+  "params": 170,
+  "lr": 0.02,
+  "solved": 8,
+  "mean": 1.0,
+  "std": 0.0,
+  "best": 1.0,
+  "cube_min": 0.66357,
+  "cube_max": 1.0,
+  "any_lr": [
+   7,
+   7,
+   8
+  ]
+ },
+ "T L=6 k=5": {
+  "params": 170,
+  "lr": 0.008,
+  "solved": 8,
+  "mean": 1.0,
+  "std": 0.0,
+  "best": 1.0,
+  "cube_min": 0.93628,
+  "cube_max": 1.0,
+  "any_lr": [
+   8,
+   8,
+   8
+  ]
+ },
+ "T L=6 k=6": {
+  "params": 170,
+  "lr": 0.02,
+  "solved": 8,
+  "mean": 1.0,
+  "std": 0.0,
+  "best": 1.0,
+  "cube_min": 0.6748,
+  "cube_max": 1.0,
+  "any_lr": [
+   7,
+   7,
+   8
+  ]
+ },
+ "train L=6 k=3": {
+  "params": 242,
+  "lr": 0.005,
+  "solved": 8,
+  "mean": 1.0,
+  "std": 0.0,
+  "best": 1.0,
+  "cube_min": 0.99829,
+  "cube_max": 1.0,
+  "any_lr": [
+   8,
+   8,
+   8
+  ]
+ },
+ "train L=6 k=4": {
+  "params": 242,
+  "lr": 0.005,
+  "solved": 8,
+  "mean": 1.0,
+  "std": 0.0,
+  "best": 1.0,
+  "cube_min": 1.0,
+  "cube_max": 1.0,
+  "any_lr": [
+   8,
+   8,
+   8
+  ]
+ },
+ "train L=6 k=5": {
+  "params": 242,
+  "lr": 0.005,
+  "solved": 8,
+  "mean": 1.0,
+  "std": 0.0,
+  "best": 1.0,
+  "cube_min": 0.99976,
+  "cube_max": 1.0,
+  "any_lr": [
+   8,
+   8,
+   8
+  ]
+ },
+ "train L=6 k=6": {
+  "params": 242,
+  "lr": 0.005,
+  "solved": 8,
+  "mean": 1.0,
+  "std": 0.0,
+  "best": 1.0,
+  "cube_min": 0.99927,
+  "cube_max": 1.0,
+  "any_lr": [
+   8,
+   8,
+   8
+  ]
+ }
+}
